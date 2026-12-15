@@ -7,7 +7,7 @@
 
   <title>Suzy Q's Navi Glow Salon and Spa | Threading, Waxing, Facials &amp; Hair in Brampton</title>
   <meta name="description" content="Full-service beauty studio in Brampton for threading, waxing, facials, mani-pedi, massage, hair, makeup and henna. Call or message to book your visit." />
-  <link rel="canonical" href="https://naviglowstudio.ca/" />
+  <link rel="canonical" href="https://suzyqsnaviglowsalonandspa.ca/" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#08080a" />
   <meta name="author" content="Suzy Q's Navi Glow Salon and Spa" />
@@ -24,8 +24,8 @@
   <meta property="og:locale" content="en_CA" />
   <meta property="og:title" content="Suzy Q's Navi Glow Salon and Spa | Threading, Waxing, Facials &amp; Hair in Brampton" />
   <meta property="og:description" content="A full-service beauty studio in Brampton for threading, waxing, facials, nails, massage, hair, makeup and henna. Warm, unhurried care." />
-  <meta property="og:url" content="https://naviglowstudio.ca/" />
-  <meta property="og:image" content="https://naviglowstudio.ca/assets/og-image.jpg" />
+  <meta property="og:url" content="https://suzyqsnaviglowsalonandspa.ca/" />
+  <meta property="og:image" content="https://suzyqsnaviglowsalonandspa.ca/assets/og-image.jpg" />
   <meta property="og:image:alt" content="Editorial beauty portrait with gold eye makeup from Suzy Q's Navi Glow Salon and Spa" />
   <meta property="og:image:width" content="600" />
   <meta property="og:image:height" content="900" />
@@ -34,7 +34,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Suzy Q's Navi Glow Salon and Spa | Salon and Spa in Brampton, ON" />
   <meta name="twitter:description" content="Threading, waxing, facials, mani-pedi, massage, hair, makeup and henna in Brampton, Ontario." />
-  <meta name="twitter:image" content="https://naviglowstudio.ca/assets/og-image.jpg" />
+  <meta name="twitter:image" content="https://suzyqsnaviglowsalonandspa.ca/assets/og-image.jpg" />
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/favicon.svg" />
@@ -53,19 +53,19 @@
   {
     "@context": "https://schema.org",
     "@type": "BeautySalon",
-    "@id": "https://naviglowstudio.ca/#studio",
+    "@id": "https://suzyqsnaviglowsalonandspa.ca/#studio",
     "name": "Suzy Q's Navi Glow Salon and Spa",
     "alternateName": "Suzy Q's Navi Glow",
     "description": "Full-service beauty studio in Brampton, Ontario offering threading, waxing, facials, manicure and pedicure, massage, hair styling, hair colour, makeup and henna.",
-    "url": "https://naviglowstudio.ca/",
+    "url": "https://suzyqsnaviglowsalonandspa.ca/",
     "telephone": "+1-905-555-0142",
     "priceRange": "$$",
     "currenciesAccepted": "CAD",
     "paymentAccepted": "Cash, Debit, Credit, e-Transfer",
     "image": [
-      "https://naviglowstudio.ca/assets/studio-interior.webp",
-      "https://naviglowstudio.ca/assets/makeup-editorial.webp",
-      "https://naviglowstudio.ca/assets/facial-glow.webp"
+      "https://suzyqsnaviglowsalonandspa.ca/assets/studio-interior.webp",
+      "https://suzyqsnaviglowsalonandspa.ca/assets/makeup-editorial.webp",
+      "https://suzyqsnaviglowsalonandspa.ca/assets/facial-glow.webp"
     ],
     "address": {
       "@type": "PostalAddress",
@@ -670,7 +670,7 @@
         <div class="visit-panel">
           <div class="visit-copy">
             <p class="label">07 — Visit</p>
-            <h2 id="visit-title">Book the room.</h2>
+            <h2 id="visit-title">Book the appointment.</h2>
             <p class="visit-lede">Tell us what you are hoping for and we will match you to the right service and the right amount of time. Appointment requests are answered in order, within one business day.</p>
 
             <div class="visit-actions">
@@ -806,8 +806,6 @@
   let scrollRaf = 0;
   let trustedTopOrigin = null;
 
-  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
-  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
   // across multiple labels.
   function matchesAllowedOrigin(origin) {
     if (!origin) return false;
@@ -826,12 +824,8 @@
     return false;
   }
 
-  // Trust decision: when the sender is same-origin-visible (event.origin is a
-  // real origin like https://www.perplexity.ai) we trust event.origin directly.
-  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
-  // broker's stamped `parentOrigin` to identify the top window. The fallback
-  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
-  // on the response path (see postToTrustedTop) to ensure replies can't be
+ 
+  
   // delivered to anyone but the actual top window of that claimed origin.
   function getTrustedParentOrigin(event) {
     const forwardedParentOrigin =
