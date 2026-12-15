@@ -1,21 +1,22 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://naviglowstudio.ca/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://suzyqsnaviglowsalonandspa.ca/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://naviglowstudio.ca/assets/studio-interior.webp</image:loc>
+      <image:loc>https://suzyqsnaviglowsalonandspa.ca/assets/studio-interior.webp</image:loc>
       <image:title>Suzy Q's Navi Glow Salon and Spa interior in Brampton, Ontario</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://naviglowstudio.ca/assets/makeup-editorial.webp</image:loc>
+      <image:loc>https://suzyqsnaviglowsalonandspa.ca/assets/makeup-editorial.webp</image:loc>
       <image:title>Editorial beauty look with silver chrome eye makeup</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://naviglowstudio.ca/assets/facial-glow.webp</image:loc>
+      <image:loc>https://suzyqsnaviglowsalonandspa.ca/assets/facial-glow.webp</image:loc>
       <image:title>Signature Glow Facial finish at Suzy Q's Navi Glow Salon and Spa</image:title>
     </image:image>
   </url>
