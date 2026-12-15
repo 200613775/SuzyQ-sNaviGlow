@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://naviglowstudio.ca/sitemap.xml
+Sitemap: https://suzyqsnaviglowsalonandspa.ca/sitemap.xml
